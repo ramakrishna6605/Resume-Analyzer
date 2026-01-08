@@ -18,9 +18,9 @@ export function Resume_Reviewer(){
             let res=await fetch("http://127.0.0.1:8000/api/review-resume/",{
                 method:"POST",
                 headers:{
-                    "Content-type":"application/json"
+                    "Content-Type":"application/json"
                 },
-                body:JSON.stringify({resumeText})
+                body:JSON.stringify({resume_text:resumeText})
             })
             let data=await res.json();
             if (!res.ok)throw new Error(data.error);
